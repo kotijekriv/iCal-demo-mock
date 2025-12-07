@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mock iCal Generator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edge Case - Fully Booked (100% Blocked)
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20251101T092534Z
+UID:edge-full-001@ical-mock-feeds.github.io
+SUMMARY:Long-term rental - Not available
+DESCRIPTION:Entire 13-month period blocked for long-term tenant
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
